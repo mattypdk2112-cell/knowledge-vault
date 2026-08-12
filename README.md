@@ -30,16 +30,16 @@ For every input you get two things:
 
 ### Claude Code
 
-Clone it into your personal skills folder.
+Clone it into your personal skills folder. These go in your **terminal**, not your browser.
 
 **macOS / Linux**
 ```bash
-git clone https://github.com/mattypdk2112-cell/knowledge-vault.git ~/.claude/skills/knowledge-vault
+git clone https://github.com/mattypdk2112-cell/knowledge-vault ~/.claude/skills/knowledge-vault
 ```
 
 **Windows (PowerShell)**
 ```powershell
-git clone https://github.com/mattypdk2112-cell/knowledge-vault.git "$env:USERPROFILE\.claude\skills\knowledge-vault"
+git clone https://github.com/mattypdk2112-cell/knowledge-vault "$env:USERPROFILE\.claude\skills\knowledge-vault"
 ```
 
 Claude Code picks it up straight away, no restart needed. That is the whole install.
